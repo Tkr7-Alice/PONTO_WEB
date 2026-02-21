@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>Dashboard Administrativo</title>
+
+    <!-- CSS externo -->
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+
+    <header>
+        <!-- Logo futura -->
+        <!-- <img src="{{ url_for('static', filename='img/logo.png') }}" alt="Logomarca"> -->
+
+        <strong>PONTO WEB</strong>
+
+        <a href="{{ url_for('auth.logout') }}">Sair</a>
+    </header>
+
+    <main>
+        <h1>Dashboard Administrativo</h1>
+        <p>Login realizado com sucesso ✅</p>
+    </main>
+
+</body>
+</html>
